@@ -18,7 +18,7 @@ Applied to real correlator data from a single gauge ensemble, the CAA estimator 
   <img src="figures/error_reduction_ll.png" alt="Error reduction for the ll correlator" width="850"/>
 </p>
 
-An error reduction of $R$ is a **variance** reduction of $R^2$: the precision of $R^2$ times more expensive `exact` configurations. The table below reports the median $R$ and $R^2$ per distance window, measured against the `exact_exact` baseline:
+An error reduction of $R$ is a **variance** reduction of $R^2$: the precision of $R^2$ times more expensive `exact` configurations. The table below reports the median $R$ and $R^2$ per distance window, measured against the `exact_exact` baseline. They use unbinned jackknife errors, as in [arXiv 2410.17053](https://inspirehep.net/literature/2841842); `statpy` did not have the gamma method at the time. With gamma-method errors, which include the mild autocorrelations of the data, the values for the correlators change by less than 10% (see the notebook):
 
 | observable | strategy | window | $t/a$ range | error reduction $R$ | effective statistics $R^2$ |
 | --- | --- | --- | --- | --: | --: |
@@ -41,7 +41,7 @@ The [notebook](https://github.com/spieseba/caa-control-variates/blob/main/covari
 
 ## Setup
 
-Prerequisites: Python >= 3.12 and [`uv`](https://docs.astral.sh/uv/getting-started/).
+Prerequisites: Python >= 3.14 and [`uv`](https://docs.astral.sh/uv/getting-started/).
 
 The analysis is built on [`statpy`](https://github.com/spieseba/statpy), which is not published on PyPI. Clone it to a path of your choice and register that checkout as a dependency:
 
