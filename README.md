@@ -6,7 +6,7 @@ In statistical terms, CAA is a **[control-variates](https://en.wikipedia.org/wik
 
 It includes a Jupyter notebook ([view here](https://github.com/spieseba/caa-control-variates/blob/main/covariant_approximation_averaging.ipynb)) with the full analysis and visualizations, built on my [`statpy`](https://github.com/spieseba/statpy) library.
 
-The underlying correlator data is not publicly redistributable; the notebook ships with committed outputs so all results are visible without rerunning.
+The underlying correlator data is not publicly redistributable; the notebook is committed with outputs so all results are visible without rerunning.
 
 ---
 
