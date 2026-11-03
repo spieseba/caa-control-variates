@@ -35,7 +35,7 @@ The improvement is largest in the **short-distance window** (one to two orders o
 
 This is a [**control-variates**](https://en.wikipedia.org/wiki/Control_variates) estimator (made explicit in the [closing section](#connection-to-control-variates)), but it departs from the textbook version: the control coefficient is **fixed at $c = 1$** rather than tuned to minimize variance, and the control mean is not known in closed form but estimated cheaply from $N_G$ symmetry copies, leaving a residual $1/N_G$ term in the error.
 
-The [notebook](https://github.com/spieseba/caa-control-variates/blob/main/covariant_approximation_averaging.ipynb) reproduces every number and plot above, including thermalization and autocorrelation checks on the raw MCMC data.
+The [notebook](https://github.com/spieseba/caa-control-variates/blob/main/covariant_approximation_averaging.ipynb) reproduces every number and plot above, including thermalization and autocorrelation checks on the MCMC data.
 
 ---
 
